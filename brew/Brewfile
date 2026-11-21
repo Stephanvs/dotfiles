@@ -268,8 +268,6 @@ cask "raycast"
 cask "rider"
 # Open source virtual/remote desktop application
 cask "rustdesk"
-# Instant messaging application focusing on security
-cask "signal"
 # Music streaming service
 cask "spotify"
 # Minimal GUI for AI code agents
@@ -294,10 +292,6 @@ cask "vlc"
 cask "wezterm"
 # Multiplayer code editor
 cask "zed"
-# Gecko based web browser
-cask "zen"
-vscode "anysphere.remote-containers"
-vscode "anysphere.remote-ssh"
 go "github.com/go-delve/delve/cmd/dlv"
 go "golang.org/x/tools/gopls"
 go "honnef.co/go/tools/cmd/staticcheck"
