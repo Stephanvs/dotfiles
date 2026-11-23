@@ -256,8 +256,6 @@ cask "opencode-desktop"
 cask "orbstack"
 # Desktop virtualization software
 cask "parallels"
-# Self-hosted daemon for AI coding agents
-cask "paseo"
 # Client for Proton Mail and Proton Calendar
 cask "proton-mail"
 # HTTP debugging proxy
@@ -268,6 +266,8 @@ cask "raycast"
 cask "rider"
 # Open source virtual/remote desktop application
 cask "rustdesk"
+# Instant messaging application focusing on security
+cask "signal"
 # Music streaming service
 cask "spotify"
 # Minimal GUI for AI code agents
@@ -292,6 +292,8 @@ cask "vlc"
 cask "wezterm"
 # Multiplayer code editor
 cask "zed"
+# Gecko based web browser
+cask "zen"
 go "github.com/go-delve/delve/cmd/dlv"
 go "golang.org/x/tools/gopls"
 go "honnef.co/go/tools/cmd/staticcheck"
