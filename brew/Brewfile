@@ -216,8 +216,6 @@ cask "font-victor-mono-nerd-font"
 cask "fork"
 # Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
-# Web browser
-cask "google-chrome"
 # AI-powered notepad for meetings
 cask "granola"
 # AI teammates that work across your apps and tools
@@ -262,8 +260,6 @@ cask "proton-mail"
 cask "proxyman"
 # Control your tools with a few keystrokes
 cask "raycast"
-# .NET IDE
-cask "rider"
 # Open source virtual/remote desktop application
 cask "rustdesk"
 # Instant messaging application focusing on security
