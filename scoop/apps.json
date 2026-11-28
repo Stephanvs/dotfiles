@@ -3,19 +3,19 @@
         {
             "Name": "main",
             "Source": "https://github.com/ScoopInstaller/Main.git",
-            "Updated": "2026-11-27T21:23:40+01:00",
+            "Updated": "2026-11-28T21:23:10+01:00",
             "Manifests": 1730
         },
         {
             "Name": "extras",
             "Source": "https://github.com/ScoopInstaller/Extras",
-            "Updated": "2026-11-27T21:23:59+01:00",
+            "Updated": "2026-11-28T21:49:22+01:00",
             "Manifests": 2479
         },
         {
             "Name": "versions",
             "Source": "https://github.com/ScoopInstaller/Versions",
-            "Updated": "2026-11-27T15:01:54+01:00",
+            "Updated": "2026-11-28T18:00:03+01:00",
             "Manifests": 651
         },
         {
@@ -27,7 +27,7 @@
         {
             "Name": "games",
             "Source": "https://github.com/Calinou/scoop-games",
-            "Updated": "2026-11-27T20:16:00+01:00",
+            "Updated": "2026-11-28T17:56:19+01:00",
             "Manifests": 427
         },
         {
@@ -74,9 +74,9 @@
         },
         {
             "Name": "antigravity-cli",
-            "Version": "1.5.18",
+            "Version": "1.5.19",
             "Source": "main",
-            "Updated": "2026-11-27T15:57:44.012671+01:00",
+            "Updated": "2026-11-28T13:00:09.7939563+01:00",
             "Info": ""
         },
         {
@@ -109,9 +109,9 @@
         },
         {
             "Name": "bat",
-            "Version": "0.26.1",
+            "Version": "0.27.0",
             "Source": "main",
-            "Updated": "2026-10-29T09:17:43.9784106+01:00",
+            "Updated": "2026-11-28T13:00:12.2968964+01:00",
             "Info": ""
         },
         {
@@ -158,9 +158,9 @@
         },
         {
             "Name": "cursor",
-            "Version": "3.32.4",
+            "Version": "3.32.10",
             "Source": "extras",
-            "Updated": "2026-11-25T07:01:53.4705954+01:00",
+            "Updated": "2026-11-28T02:01:58.1034938+01:00",
             "Info": ""
         },
         {
@@ -172,9 +172,9 @@
         },
         {
             "Name": "delta",
-            "Version": "0.22.0",
+            "Version": "0.23.0",
             "Source": "main",
-            "Updated": "2026-11-23T07:00:19.6106576+01:00",
+            "Updated": "2026-11-28T22:00:15.621198+01:00",
             "Info": ""
         },
         {
