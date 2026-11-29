@@ -3,19 +3,19 @@
         {
             "Name": "main",
             "Source": "https://github.com/ScoopInstaller/Main.git",
-            "Updated": "2026-11-28T21:23:10+01:00",
+            "Updated": "2026-11-29T21:24:16+01:00",
             "Manifests": 1730
         },
         {
             "Name": "extras",
             "Source": "https://github.com/ScoopInstaller/Extras",
-            "Updated": "2026-11-28T21:49:22+01:00",
+            "Updated": "2026-11-29T17:28:38+01:00",
             "Manifests": 2479
         },
         {
             "Name": "versions",
             "Source": "https://github.com/ScoopInstaller/Versions",
-            "Updated": "2026-11-28T18:00:03+01:00",
+            "Updated": "2026-11-29T14:34:06+01:00",
             "Manifests": 651
         },
         {
@@ -27,7 +27,7 @@
         {
             "Name": "games",
             "Source": "https://github.com/Calinou/scoop-games",
-            "Updated": "2026-11-28T17:56:19+01:00",
+            "Updated": "2026-11-29T14:28:26+01:00",
             "Manifests": 427
         },
         {
@@ -39,7 +39,7 @@
         {
             "Name": "tokentop",
             "Source": "https://github.com/tokentopapp/scoop-tokentop",
-            "Updated": "2026-11-16T05:46:20+01:00",
+            "Updated": "2026-11-29T02:39:21+01:00",
             "Manifests": 0
         }
     ],
@@ -74,9 +74,9 @@
         },
         {
             "Name": "antigravity-cli",
-            "Version": "1.5.19",
+            "Version": "1.5.20",
             "Source": "main",
-            "Updated": "2026-11-28T13:00:09.7939563+01:00",
+            "Updated": "2026-11-29T11:00:29.8770163+01:00",
             "Info": ""
         },
         {
@@ -88,9 +88,9 @@
         },
         {
             "Name": "autohotkey",
-            "Version": "2.0.32",
+            "Version": "2.0.33",
             "Source": "extras",
-            "Updated": "2026-11-21T04:00:19.2416982+01:00",
+            "Updated": "2026-11-29T11:00:35.3719276+01:00",
             "Info": ""
         },
         {
@@ -431,9 +431,9 @@
         },
         {
             "Name": "ollama-full",
-            "Version": "0.40.18",
+            "Version": "0.40.19",
             "Source": "extras",
-            "Updated": "2026-11-24T15:02:01.9096743+01:00",
+            "Updated": "2026-11-29T04:02:55.9380464+01:00",
             "Info": ""
         },
         {
@@ -578,9 +578,9 @@
         },
         {
             "Name": "tokentop",
-            "Version": "0.9.0",
+            "Version": "0.9.1",
             "Source": "tokentop",
-            "Updated": "2026-11-16T07:00:20.1294821+01:00",
+            "Updated": "2026-11-29T04:03:01.3018859+01:00",
             "Info": ""
         },
         {
