@@ -51,23 +51,23 @@ alwaysApply: true
 # pstack model configuration. One line per role. Delete a line to fall back to the skill default.
 # `inherit-parent` or `auto` as a value: the role runs on the parent chat model (omit Task `model`). Alias entries in a panel list still count toward its fan-out.
 # budget: unlimited (max)
-feature, refactoring: grok-4.7-xhigh-fast
-bug-fix: grok-4.7-xhigh-fast
-perf-issue: grok-4.7-xhigh-fast
-hillclimb: grok-4.7-xhigh-fast
+feature, refactoring: claude-opus-5-5-xhigh
+bug-fix: claude-opus-5-5-xhigh
+perf-issue: claude-opus-5-5-xhigh
+hillclimb: claude-opus-5-5-xhigh
 judgment and prose: claude-opus-5-5-max
 hardest tasks: claude-opus-5-5-max
-how explorer: grok-4.7-xhigh-fast
+how explorer: claude-opus-5-5-xhigh
 how explainer: claude-opus-5-5-max
-why investigators: grok-4.7-xhigh-fast
+why investigators: claude-opus-5-5-xhigh
 why synthesizer: claude-opus-5-5-max
 reflect tooling: gpt-5.6-sol-max
 reflect judgment, divergent, synthesizer: claude-opus-5-5-max
-arena runners: claude-opus-5-5-max, gpt-5.6-sol-max, grok-4.7-xhigh-fast
-arena cross-judge pool: claude-opus-5-5-max, gpt-5.6-sol-max, grok-4.7-xhigh-fast
-swarm workers: grok-4.7-xhigh-fast
-architect runners: claude-opus-5-5-max, gpt-5.6-sol-max, grok-4.7-xhigh-fast
-interrogate reviewers: claude-opus-5-5-max, gpt-5.6-sol-max, grok-4.7-xhigh-fast
+arena runners: claude-opus-5-5-max, gpt-5.6-sol-max, claude-opus-5-5-xhigh
+arena cross-judge pool: claude-opus-5-5-max, gpt-5.6-sol-max, claude-opus-5-5-xhigh
+swarm workers: claude-opus-5-5-xhigh
+architect runners: claude-opus-5-5-max, gpt-5.6-sol-max, claude-opus-5-5-xhigh
+interrogate reviewers: claude-fable-5-2-max, gpt-6-astra-max
 ```
 
 ### 6. Confirm

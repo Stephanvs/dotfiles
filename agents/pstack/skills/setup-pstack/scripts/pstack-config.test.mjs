@@ -40,11 +40,16 @@ const slugs = normalizeCapabilities({
 	modelField: "slug",
 	models: [
 		"claude-opus-5-5-max",
+		"claude-opus-5-5-xhigh",
 		"claude-opus-5-5-medium",
 		"grok-4.7-xhigh-fast",
 		"grok-4.7-medium-fast",
 		"gpt-5.6-sol-max",
 		"gpt-5.6-sol-low",
+		"claude-fable-5-2-max",
+		"claude-fable-5-2-medium",
+		"gpt-6-astra-max",
+		"gpt-6-astra-medium",
 	],
 });
 
@@ -145,12 +150,12 @@ test("validation uses only the supplied capabilities", () => {
 
 test("slug budgets rewrite the effort token, fall back within a family, or ask", () => {
 	const { roles, needsChoice } = applyBudget(defaultConfig(), slugs, "small");
-	assert.deepEqual(roles["bug-fix"], [{ model: "grok-4.7-medium-fast" }]);
+	assert.deepEqual(roles["bug-fix"], [{ model: "claude-opus-5-5-medium" }]);
 	assert.deepEqual(roles["judgment and prose"], [{ model: "claude-opus-5-5-medium" }]);
 	assert.deepEqual(roles["arena runners"], [
 		{ model: "claude-opus-5-5-medium" },
 		{ model: "gpt-5.6-sol-low" },
-		{ model: "grok-4.7-medium-fast" },
+		{ model: "claude-opus-5-5-medium" },
 	]);
 	assert.deepEqual(needsChoice, []);
 	const sparse = normalizeCapabilities({ runtime: "cursor", modelField: "slug", models: ["gpt-5.6-sol-max"] });
