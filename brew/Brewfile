@@ -44,8 +44,6 @@ brew "coreutils"
 brew "gnutls"
 # GNU Emacs text editor
 brew "emacs"
-# Validating, recursive, caching DNS resolver
-brew "unbound"
 # Emacs dependency management
 brew "cask"
 # Object-file caching compiler wrapper
@@ -130,6 +128,8 @@ brew "syncthing", restart_service: :changed
 brew "tmux"
 # Display directories as trees (with optional color/HTML output)
 brew "tree"
+# Validating, recursive, caching DNS resolver
+brew "unbound"
 # Command-line client for WebSockets
 brew "websocat"
 # Internet file retriever
@@ -205,12 +205,19 @@ cask "discord"
 cask "fantastical"
 # Collaborative team software
 cask "figma"
+# Cascadia Code patched with Nerd Fonts developer icons
 cask "font-caskaydia-cove-nerd-font"
+# Commit Mono patched with Nerd Fonts developer icons
 cask "font-commit-mono-nerd-font"
+# Hack patched with Nerd Fonts developer icons
 cask "font-hack-nerd-font"
+# Iosevka patched with Nerd Fonts developer icons
 cask "font-iosevka-nerd-font"
+# JetBrains Mono patched with Nerd Fonts developer icons
 cask "font-jetbrains-mono-nerd-font"
+# Monaspace patched with Nerd Fonts developer icons
 cask "font-monaspice-nerd-font"
+# Victor Mono patched with Nerd Fonts developer icons
 cask "font-victor-mono-nerd-font"
 # Git client
 cask "fork"
@@ -242,8 +249,6 @@ cask "microsoft-openjdk"
 cask "moonlight"
 # Unofficial desktop client for F1 TV
 cask "multiviewer"
-# Cloud gaming platform
-cask "nvidia-geforce-now"
 # Open-source software for live streaming and screen recording
 cask "obs"
 # Knowledge base that works on top of a local folder of plain text Markdown files
