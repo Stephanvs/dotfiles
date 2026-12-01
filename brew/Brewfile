@@ -193,8 +193,6 @@ cask "cmux"
 cask "codex"
 # Menu bar app for tracking agentic coding limits and usage
 cask "codexbar"
-# Write, edit, and chat about your code with AI
-cask "cursor"
 # Browser for SQLite databases
 cask "db-browser-for-sqlite"
 # Virtual monitor for screen sharing
@@ -229,6 +227,8 @@ cask "granola"
 cask "grok-bot"
 # Extensible coding agent for the terminal
 cask "grok-build"
+# Write, edit, and chat about your code with AI
+cask "grok-build-app"
 # Chromium-based web browser
 cask "helium-browser"
 # Local voice dictation
