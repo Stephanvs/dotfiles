@@ -3,19 +3,19 @@
         {
             "Name": "main",
             "Source": "https://github.com/ScoopInstaller/Main.git",
-            "Updated": "2026-11-30T21:24:18+01:00",
+            "Updated": "2026-12-01T21:30:20+01:00",
             "Manifests": 1732
         },
         {
             "Name": "extras",
             "Source": "https://github.com/ScoopInstaller/Extras",
-            "Updated": "2026-11-30T21:24:38+01:00",
+            "Updated": "2026-12-01T21:30:38+01:00",
             "Manifests": 2479
         },
         {
             "Name": "versions",
             "Source": "https://github.com/ScoopInstaller/Versions",
-            "Updated": "2026-11-30T09:44:12+01:00",
+            "Updated": "2026-12-01T03:36:34+01:00",
             "Manifests": 651
         },
         {
@@ -27,7 +27,7 @@
         {
             "Name": "games",
             "Source": "https://github.com/Calinou/scoop-games",
-            "Updated": "2026-11-30T18:34:40+01:00",
+            "Updated": "2026-12-01T03:16:55+01:00",
             "Manifests": 427
         },
         {
@@ -46,9 +46,9 @@
     "apps": [
         {
             "Name": "1password-cli",
-            "Version": "2.42.0",
+            "Version": "2.43.0",
             "Source": "main",
-            "Updated": "2026-11-05T05:00:18.0652508+01:00",
+            "Updated": "2026-12-01T19:00:18.2182009+01:00",
             "Info": ""
         },
         {
@@ -74,9 +74,9 @@
         },
         {
             "Name": "antigravity-cli",
-            "Version": "1.5.20",
+            "Version": "1.5.21",
             "Source": "main",
-            "Updated": "2026-11-29T11:00:29.8770163+01:00",
+            "Updated": "2026-12-01T11:00:25.0620868+01:00",
             "Info": ""
         },
         {
@@ -95,9 +95,9 @@
         },
         {
             "Name": "azure-cli",
-            "Version": "2.93.0",
+            "Version": "2.94.0",
             "Source": "main",
-            "Updated": "2026-11-16T03:00:56.1875478+01:00",
+            "Updated": "2026-12-01T03:01:06.3072332+01:00",
             "Info": ""
         },
         {
@@ -256,9 +256,9 @@
         },
         {
             "Name": "glow",
-            "Version": "3.0.0",
+            "Version": "3.1.0",
             "Source": "main",
-            "Updated": "2026-08-21T11:10:35.7148032+02:00",
+            "Updated": "2026-12-01T12:00:09.4621356+01:00",
             "Info": ""
         },
         {
@@ -389,9 +389,9 @@
         },
         {
             "Name": "neovim",
-            "Version": "0.12.6",
+            "Version": "0.12.7",
             "Source": "main",
-            "Updated": "2026-10-09T20:00:18.9962271+02:00",
+            "Updated": "2026-12-01T19:00:35.1168812+01:00",
             "Info": ""
         },
         {
@@ -403,9 +403,9 @@
         },
         {
             "Name": "nodejs-lts",
-            "Version": "26.13.1",
+            "Version": "26.14.0",
             "Source": "main",
-            "Updated": "2026-11-12T09:21:04.3504767+01:00",
+            "Updated": "2026-12-01T03:01:20.9849592+01:00",
             "Info": ""
         },
         {
@@ -560,13 +560,6 @@
             "Version": "2.1.9",
             "Source": "extras",
             "Updated": "2026-10-26T08:03:51.455732+01:00",
-            "Info": ""
-        },
-        {
-            "Name": "t3code",
-            "Version": "0.1.13",
-            "Source": "extras",
-            "Updated": "2026-11-27T03:00:29.3649457+01:00",
             "Info": ""
         },
         {
