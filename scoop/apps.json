@@ -3,19 +3,19 @@
         {
             "Name": "main",
             "Source": "https://github.com/ScoopInstaller/Main.git",
-            "Updated": "2026-12-01T21:30:20+01:00",
+            "Updated": "2026-12-02T21:29:41+01:00",
             "Manifests": 1732
         },
         {
             "Name": "extras",
             "Source": "https://github.com/ScoopInstaller/Extras",
-            "Updated": "2026-12-01T21:30:38+01:00",
+            "Updated": "2026-12-02T21:30:51+01:00",
             "Manifests": 2479
         },
         {
             "Name": "versions",
             "Source": "https://github.com/ScoopInstaller/Versions",
-            "Updated": "2026-12-01T03:36:34+01:00",
+            "Updated": "2026-12-02T12:54:41+01:00",
             "Manifests": 651
         },
         {
@@ -27,7 +27,7 @@
         {
             "Name": "games",
             "Source": "https://github.com/Calinou/scoop-games",
-            "Updated": "2026-12-01T03:16:55+01:00",
+            "Updated": "2026-12-01T23:43:27+01:00",
             "Manifests": 427
         },
         {
@@ -74,9 +74,9 @@
         },
         {
             "Name": "antigravity-cli",
-            "Version": "1.5.21",
+            "Version": "1.5.22",
             "Source": "main",
-            "Updated": "2026-12-01T11:00:25.0620868+01:00",
+            "Updated": "2026-12-02T10:00:30.3990579+01:00",
             "Info": ""
         },
         {
@@ -151,16 +151,16 @@
         },
         {
             "Name": "codex",
-            "Version": "0.172.0",
+            "Version": "0.173.0",
             "Source": "main",
-            "Updated": "2026-11-24T03:00:20.8559224+01:00",
+            "Updated": "2026-12-02T06:00:27.6134524+01:00",
             "Info": ""
         },
         {
             "Name": "cursor",
-            "Version": "3.32.24",
+            "Version": "3.32.25",
             "Source": "extras",
-            "Updated": "2026-11-30T23:03:52.7815155+01:00",
+            "Updated": "2026-12-02T18:02:06.4784898+01:00",
             "Info": ""
         },
         {
@@ -347,9 +347,9 @@
         },
         {
             "Name": "lazygit",
-            "Version": "0.66.3",
+            "Version": "0.67.0",
             "Source": "extras",
-            "Updated": "2026-11-09T09:16:03.9266175+01:00",
+            "Updated": "2026-12-02T18:02:08.1851867+01:00",
             "Info": ""
         },
         {
@@ -424,9 +424,9 @@
         },
         {
             "Name": "odin",
-            "Version": "2026-11a",
+            "Version": "2026-12",
             "Source": "versions",
-            "Updated": "2026-11-17T22:43:44.187454+01:00",
+            "Updated": "2026-12-02T02:00:40.1519979+01:00",
             "Info": ""
         },
         {
@@ -599,9 +599,9 @@
         },
         {
             "Name": "vscode",
-            "Version": "1.148.0",
+            "Version": "1.149.0",
             "Source": "extras",
-            "Updated": "2026-11-25T15:01:09.0978904+01:00",
+            "Updated": "2026-12-02T14:02:29.0001449+01:00",
             "Info": ""
         },
         {
@@ -620,9 +620,9 @@
         },
         {
             "Name": "wireshark",
-            "Version": "4.6.10",
+            "Version": "5.0.0",
             "Source": "extras",
-            "Updated": "2026-11-19T05:00:30.1197718+01:00",
+            "Updated": "2026-12-02T22:05:52.6987642+01:00",
             "Info": ""
         },
         {
@@ -641,9 +641,9 @@
         },
         {
             "Name": "zed",
-            "Version": "1.30.2",
+            "Version": "1.31.0",
             "Source": "extras",
-            "Updated": "2026-11-26T03:11:21.9400447+01:00",
+            "Updated": "2026-12-02T18:02:19.7460508+01:00",
             "Info": ""
         },
         {
