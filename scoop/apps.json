@@ -3,19 +3,19 @@
         {
             "Name": "main",
             "Source": "https://github.com/ScoopInstaller/Main.git",
-            "Updated": "2026-12-03T21:29:04+01:00",
-            "Manifests": 1732
+            "Updated": "2026-12-04T21:24:37+01:00",
+            "Manifests": 1733
         },
         {
             "Name": "extras",
             "Source": "https://github.com/ScoopInstaller/Extras",
-            "Updated": "2026-12-03T21:29:01+01:00",
+            "Updated": "2026-12-04T21:24:44+01:00",
             "Manifests": 2479
         },
         {
             "Name": "versions",
             "Source": "https://github.com/ScoopInstaller/Versions",
-            "Updated": "2026-12-03T06:41:20+01:00",
+            "Updated": "2026-12-04T14:58:40+01:00",
             "Manifests": 651
         },
         {
@@ -27,7 +27,7 @@
         {
             "Name": "games",
             "Source": "https://github.com/Calinou/scoop-games",
-            "Updated": "2026-12-03T16:26:57+01:00",
+            "Updated": "2026-12-04T14:55:03+01:00",
             "Manifests": 427
         },
         {
@@ -74,9 +74,9 @@
         },
         {
             "Name": "antigravity-cli",
-            "Version": "1.5.23",
+            "Version": "1.5.24",
             "Source": "main",
-            "Updated": "2026-12-03T10:00:32.7176365+01:00",
+            "Updated": "2026-12-04T10:00:31.0190129+01:00",
             "Info": ""
         },
         {
@@ -151,9 +151,9 @@
         },
         {
             "Name": "codex",
-            "Version": "0.173.0",
+            "Version": "0.174.0",
             "Source": "main",
-            "Updated": "2026-12-02T06:00:27.6134524+01:00",
+            "Updated": "2026-12-04T06:00:31.5850279+01:00",
             "Info": ""
         },
         {
@@ -214,16 +214,16 @@
         },
         {
             "Name": "fork",
-            "Version": "2.24.0",
+            "Version": "2.25.0",
             "Source": "extras",
-            "Updated": "2026-11-07T01:00:22.6743406+01:00",
+            "Updated": "2026-12-04T22:00:18.7791424+01:00",
             "Info": ""
         },
         {
             "Name": "gh",
-            "Version": "2.106.0",
+            "Version": "2.106.1",
             "Source": "main",
-            "Updated": "2026-11-26T03:11:09.5966926+01:00",
+            "Updated": "2026-12-04T06:00:33.0067864+01:00",
             "Info": ""
         },
         {
@@ -431,16 +431,16 @@
         },
         {
             "Name": "ollama-full",
-            "Version": "0.40.19",
+            "Version": "0.40.21",
             "Source": "extras",
-            "Updated": "2026-11-29T04:02:55.9380464+01:00",
+            "Updated": "2026-12-04T10:03:12.7359077+01:00",
             "Info": ""
         },
         {
             "Name": "opencode2",
-            "Version": "2.4.3",
+            "Version": "2.4.4",
             "Source": "versions",
-            "Updated": "2026-11-30T03:00:25.1582798+01:00",
+            "Updated": "2026-12-04T06:03:43.822392+01:00",
             "Info": ""
         },
         {
@@ -564,9 +564,9 @@
         },
         {
             "Name": "telegram",
-            "Version": "7.5.0",
+            "Version": "7.5.1",
             "Source": "extras",
-            "Updated": "2026-12-03T18:00:18.4388581+01:00",
+            "Updated": "2026-12-04T18:00:17.273965+01:00",
             "Info": ""
         },
         {
