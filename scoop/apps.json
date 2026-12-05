@@ -3,19 +3,19 @@
         {
             "Name": "main",
             "Source": "https://github.com/ScoopInstaller/Main.git",
-            "Updated": "2026-12-04T21:24:37+01:00",
-            "Manifests": 1733
+            "Updated": "2026-12-05T21:23:03+01:00",
+            "Manifests": 1737
         },
         {
             "Name": "extras",
             "Source": "https://github.com/ScoopInstaller/Extras",
-            "Updated": "2026-12-04T21:24:44+01:00",
-            "Manifests": 2479
+            "Updated": "2026-12-05T21:23:56+01:00",
+            "Manifests": 2480
         },
         {
             "Name": "versions",
             "Source": "https://github.com/ScoopInstaller/Versions",
-            "Updated": "2026-12-04T14:58:40+01:00",
+            "Updated": "2026-12-05T18:19:05+01:00",
             "Manifests": 651
         },
         {
@@ -27,7 +27,7 @@
         {
             "Name": "games",
             "Source": "https://github.com/Calinou/scoop-games",
-            "Updated": "2026-12-04T14:55:03+01:00",
+            "Updated": "2026-12-05T18:16:13+01:00",
             "Manifests": 427
         },
         {
@@ -74,9 +74,9 @@
         },
         {
             "Name": "antigravity-cli",
-            "Version": "1.5.24",
+            "Version": "1.5.25",
             "Source": "main",
-            "Updated": "2026-12-04T10:00:31.0190129+01:00",
+            "Updated": "2026-12-05T10:00:24.9698754+01:00",
             "Info": ""
         },
         {
@@ -158,9 +158,9 @@
         },
         {
             "Name": "cursor",
-            "Version": "3.32.25",
+            "Version": "3.33.23",
             "Source": "extras",
-            "Updated": "2026-12-02T18:02:06.4784898+01:00",
+            "Updated": "2026-12-05T06:01:46.2668229+01:00",
             "Info": ""
         },
         {
@@ -277,9 +277,9 @@
         },
         {
             "Name": "helium",
-            "Version": "0.22.6.1",
+            "Version": "0.22.7.1",
             "Source": "extras",
-            "Updated": "2026-12-03T10:00:45.3405765+01:00",
+            "Updated": "2026-12-05T10:00:36.3061258+01:00",
             "Info": ""
         },
         {
@@ -375,9 +375,9 @@
         },
         {
             "Name": "mole",
-            "Version": "1.47.0",
+            "Version": "1.48.0",
             "Source": "main",
-            "Updated": "2026-11-27T14:20:16.7109972+01:00",
+            "Updated": "2026-12-05T14:00:16.6285068+01:00",
             "Info": ""
         },
         {
@@ -438,9 +438,9 @@
         },
         {
             "Name": "opencode2",
-            "Version": "2.4.4",
+            "Version": "2.4.5",
             "Source": "versions",
-            "Updated": "2026-12-04T06:03:43.822392+01:00",
+            "Updated": "2026-12-05T10:00:40.8747598+01:00",
             "Info": ""
         },
         {
@@ -459,9 +459,9 @@
         },
         {
             "Name": "paseo",
-            "Version": "0.19.1",
+            "Version": "0.19.2",
             "Source": "extras",
-            "Updated": "2026-12-03T22:00:30.3468958+01:00",
+            "Updated": "2026-12-05T18:00:20.9725427+01:00",
             "Info": ""
         },
         {
@@ -648,9 +648,9 @@
         },
         {
             "Name": "zen-browser",
-            "Version": "1.25b",
+            "Version": "1.25.1b",
             "Source": "extras",
-            "Updated": "2026-11-30T03:00:38.2622923+01:00",
+            "Updated": "2026-12-05T14:00:24.6644309+01:00",
             "Info": ""
         },
         {
