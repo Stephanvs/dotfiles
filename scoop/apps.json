@@ -3,19 +3,19 @@
         {
             "Name": "main",
             "Source": "https://github.com/ScoopInstaller/Main.git",
-            "Updated": "2026-12-05T21:23:03+01:00",
-            "Manifests": 1737
+            "Updated": "2026-12-06T21:23:42+01:00",
+            "Manifests": 1740
         },
         {
             "Name": "extras",
             "Source": "https://github.com/ScoopInstaller/Extras",
-            "Updated": "2026-12-05T21:23:56+01:00",
+            "Updated": "2026-12-06T21:23:59+01:00",
             "Manifests": 2480
         },
         {
             "Name": "versions",
             "Source": "https://github.com/ScoopInstaller/Versions",
-            "Updated": "2026-12-05T18:19:05+01:00",
+            "Updated": "2026-12-06T14:43:38+01:00",
             "Manifests": 651
         },
         {
@@ -27,7 +27,7 @@
         {
             "Name": "games",
             "Source": "https://github.com/Calinou/scoop-games",
-            "Updated": "2026-12-05T18:16:13+01:00",
+            "Updated": "2026-12-06T14:35:38+01:00",
             "Manifests": 427
         },
         {
@@ -459,9 +459,9 @@
         },
         {
             "Name": "paseo",
-            "Version": "0.19.2",
+            "Version": "0.19.3",
             "Source": "extras",
-            "Updated": "2026-12-05T18:00:20.9725427+01:00",
+            "Updated": "2026-12-06T22:00:22.6345851+01:00",
             "Info": ""
         },
         {
@@ -529,9 +529,9 @@
         },
         {
             "Name": "starship",
-            "Version": "1.27.0",
+            "Version": "1.28.0",
             "Source": "main",
-            "Updated": "2026-10-17T19:01:56.943695+02:00",
+            "Updated": "2026-12-06T18:00:20.6301994+01:00",
             "Info": ""
         },
         {
@@ -634,9 +634,9 @@
         },
         {
             "Name": "yt-dlp",
-            "Version": "2026.11.23",
+            "Version": "2026.12.06",
             "Source": "main",
-            "Updated": "2026-11-24T03:00:28.4124782+01:00",
+            "Updated": "2026-12-06T06:00:16.2304078+01:00",
             "Info": ""
         },
         {
