@@ -177,8 +177,6 @@ cask "1password-cli"
 cask "nikitabobko/tap/aerospace"
 # Multi-track audio editor and recorder
 cask "audacity"
-# Tool to flash OS images to SD cards & USB drives
-cask "balenaetcher"
 # 3D creation suite
 cask "blender"
 # Web browser focusing on privacy
@@ -199,6 +197,8 @@ cask "db-browser-for-sqlite"
 cask "deskpad"
 # Voice and text chat software
 cask "discord"
+# Tool to flash OS images to SD cards & USB drives
+cask "etcher"
 # Calendar software
 cask "fantastical"
 # Collaborative team software
