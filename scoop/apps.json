@@ -3,19 +3,19 @@
         {
             "Name": "main",
             "Source": "https://github.com/ScoopInstaller/Main.git",
-            "Updated": "2026-12-10T21:25:39+01:00",
+            "Updated": "2026-12-11T17:29:09+01:00",
             "Manifests": 1742
         },
         {
             "Name": "extras",
             "Source": "https://github.com/ScoopInstaller/Extras",
-            "Updated": "2026-12-10T21:26:18+01:00",
+            "Updated": "2026-12-11T17:29:09+01:00",
             "Manifests": 2482
         },
         {
             "Name": "versions",
             "Source": "https://github.com/ScoopInstaller/Versions",
-            "Updated": "2026-12-10T09:55:31+01:00",
+            "Updated": "2026-12-11T09:20:30+01:00",
             "Manifests": 651
         },
         {
@@ -27,7 +27,7 @@
         {
             "Name": "games",
             "Source": "https://github.com/Calinou/scoop-games",
-            "Updated": "2026-12-10T09:51:41+01:00",
+            "Updated": "2026-12-11T12:09:04+01:00",
             "Manifests": 430
         },
         {
@@ -74,9 +74,9 @@
         },
         {
             "Name": "antigravity-cli",
-            "Version": "1.5.28",
+            "Version": "1.5.29",
             "Source": "main",
-            "Updated": "2026-12-10T12:00:26.6904865+01:00",
+            "Updated": "2026-12-11T11:00:32.304853+01:00",
             "Info": ""
         },
         {
@@ -88,9 +88,9 @@
         },
         {
             "Name": "autohotkey",
-            "Version": "2.0.33",
+            "Version": "2.0.34",
             "Source": "extras",
-            "Updated": "2026-11-29T11:00:35.3719276+01:00",
+            "Updated": "2026-12-11T11:00:37.8652739+01:00",
             "Info": ""
         },
         {
@@ -151,16 +151,23 @@
         },
         {
             "Name": "codex",
-            "Version": "0.175.0",
+            "Version": "0.177.1",
             "Source": "main",
-            "Updated": "2026-12-09T08:39:24.786225+01:00",
+            "Updated": "2026-12-11T11:00:48.3785714+01:00",
+            "Info": ""
+        },
+        {
+            "Name": "cpufetch",
+            "Version": "1.07",
+            "Source": "main",
+            "Updated": "2026-12-11T16:06:48.2644086+01:00",
             "Info": ""
         },
         {
             "Name": "cursor",
-            "Version": "3.33.38",
+            "Version": "3.34.8",
             "Source": "extras",
-            "Updated": "2026-12-09T08:40:07.3914416+01:00",
+            "Updated": "2026-12-11T07:01:19.2215741+01:00",
             "Info": ""
         },
         {
@@ -221,9 +228,9 @@
         },
         {
             "Name": "gh",
-            "Version": "2.106.1",
+            "Version": "2.107.0",
             "Source": "main",
-            "Updated": "2026-12-04T06:00:33.0067864+01:00",
+            "Updated": "2026-12-11T03:00:35.6769431+01:00",
             "Info": ""
         },
         {
@@ -388,6 +395,13 @@
             "Info": ""
         },
         {
+            "Name": "neofetch",
+            "Version": "7.1.0",
+            "Source": "main",
+            "Updated": "2026-12-11T16:08:41.3488289+01:00",
+            "Info": ""
+        },
+        {
             "Name": "neovim",
             "Version": "0.13.0",
             "Source": "main",
@@ -431,9 +445,9 @@
         },
         {
             "Name": "ollama-full",
-            "Version": "0.40.21",
+            "Version": "0.40.22",
             "Source": "extras",
-            "Updated": "2026-12-04T10:03:12.7359077+01:00",
+            "Updated": "2026-12-11T20:04:16.5941026+01:00",
             "Info": ""
         },
         {
