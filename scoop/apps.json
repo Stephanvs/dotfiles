@@ -3,19 +3,19 @@
         {
             "Name": "main",
             "Source": "https://github.com/ScoopInstaller/Main.git",
-            "Updated": "2026-12-11T17:29:09+01:00",
-            "Manifests": 1742
+            "Updated": "2026-12-12T17:26:55+01:00",
+            "Manifests": 1746
         },
         {
             "Name": "extras",
             "Source": "https://github.com/ScoopInstaller/Extras",
-            "Updated": "2026-12-11T17:29:09+01:00",
-            "Manifests": 2482
+            "Updated": "2026-12-12T17:26:39+01:00",
+            "Manifests": 2483
         },
         {
             "Name": "versions",
             "Source": "https://github.com/ScoopInstaller/Versions",
-            "Updated": "2026-12-11T09:20:30+01:00",
+            "Updated": "2026-12-12T20:50:58+01:00",
             "Manifests": 651
         },
         {
@@ -27,7 +27,7 @@
         {
             "Name": "games",
             "Source": "https://github.com/Calinou/scoop-games",
-            "Updated": "2026-12-11T12:09:04+01:00",
+            "Updated": "2026-12-12T20:43:59+01:00",
             "Manifests": 430
         },
         {
@@ -74,9 +74,9 @@
         },
         {
             "Name": "antigravity-cli",
-            "Version": "1.5.29",
+            "Version": "1.5.30",
             "Source": "main",
-            "Updated": "2026-12-11T11:00:32.304853+01:00",
+            "Updated": "2026-12-12T13:00:26.3482045+01:00",
             "Info": ""
         },
         {
@@ -151,9 +151,9 @@
         },
         {
             "Name": "codex",
-            "Version": "0.177.1",
+            "Version": "0.177.3",
             "Source": "main",
-            "Updated": "2026-12-11T11:00:48.3785714+01:00",
+            "Updated": "2026-12-12T05:00:22.420736+01:00",
             "Info": ""
         },
         {
@@ -165,9 +165,9 @@
         },
         {
             "Name": "cursor",
-            "Version": "3.34.8",
+            "Version": "3.34.14",
             "Source": "extras",
-            "Updated": "2026-12-11T07:01:19.2215741+01:00",
+            "Updated": "2026-12-12T09:01:06.8170527+01:00",
             "Info": ""
         },
         {
@@ -291,9 +291,9 @@
         },
         {
             "Name": "ilspy",
-            "Version": "11.2.0.10050",
+            "Version": "11.3.0.10298",
             "Source": "extras",
-            "Updated": "2026-10-27T13:00:36.5683104+01:00",
+            "Updated": "2026-12-12T13:00:30.4471584+01:00",
             "Info": ""
         },
         {
@@ -354,9 +354,9 @@
         },
         {
             "Name": "lazygit",
-            "Version": "0.67.0",
+            "Version": "0.68.0",
             "Source": "extras",
-            "Updated": "2026-12-02T18:02:08.1851867+01:00",
+            "Updated": "2026-12-12T21:00:18.7584639+01:00",
             "Info": ""
         },
         {
@@ -368,9 +368,9 @@
         },
         {
             "Name": "localsend",
-            "Version": "1.19.0",
+            "Version": "1.19.1",
             "Source": "extras",
-            "Updated": "2026-11-24T19:00:23.5786387+01:00",
+            "Updated": "2026-12-12T21:00:21.345687+01:00",
             "Info": ""
         },
         {
