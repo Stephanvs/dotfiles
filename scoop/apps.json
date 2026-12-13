@@ -3,19 +3,19 @@
         {
             "Name": "main",
             "Source": "https://github.com/ScoopInstaller/Main.git",
-            "Updated": "2026-12-12T17:26:55+01:00",
-            "Manifests": 1746
+            "Updated": "2026-12-13T21:26:24+01:00",
+            "Manifests": 1755
         },
         {
             "Name": "extras",
             "Source": "https://github.com/ScoopInstaller/Extras",
-            "Updated": "2026-12-12T17:26:39+01:00",
+            "Updated": "2026-12-13T21:26:20+01:00",
             "Manifests": 2483
         },
         {
             "Name": "versions",
             "Source": "https://github.com/ScoopInstaller/Versions",
-            "Updated": "2026-12-12T20:50:58+01:00",
+            "Updated": "2026-12-13T09:44:14+01:00",
             "Manifests": 651
         },
         {
@@ -27,7 +27,7 @@
         {
             "Name": "games",
             "Source": "https://github.com/Calinou/scoop-games",
-            "Updated": "2026-12-12T20:43:59+01:00",
+            "Updated": "2026-12-13T20:18:49+01:00",
             "Manifests": 430
         },
         {
@@ -151,9 +151,9 @@
         },
         {
             "Name": "codex",
-            "Version": "0.177.3",
+            "Version": "0.177.4",
             "Source": "main",
-            "Updated": "2026-12-12T05:00:22.420736+01:00",
+            "Updated": "2026-12-13T05:00:20.4187441+01:00",
             "Info": ""
         },
         {
@@ -298,9 +298,9 @@
         },
         {
             "Name": "imagemagick",
-            "Version": "7.1.2-37",
+            "Version": "7.1.2-38",
             "Source": "main",
-            "Updated": "2026-12-07T02:00:23.3948455+01:00",
+            "Updated": "2026-12-13T22:00:28.7743589+01:00",
             "Info": ""
         },
         {
@@ -641,9 +641,9 @@
         },
         {
             "Name": "yt-dlp",
-            "Version": "2026.12.06",
+            "Version": "2026.12.12",
             "Source": "main",
-            "Updated": "2026-12-06T06:00:16.2304078+01:00",
+            "Updated": "2026-12-13T05:00:21.2681644+01:00",
             "Info": ""
         },
         {
