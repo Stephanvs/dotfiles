@@ -27,7 +27,7 @@ brew "automake"
 # Securely manage AWS API credentials using AWS SSO
 brew "aws-sso-cli"
 # Official Amazon AWS command-line interface
-brew "awscli"
+brew "awscli", link: false
 # Microsoft Azure CLI 2.0
 brew "azure-cli"
 # Bourne-Again SHell, a UNIX command interpreter
@@ -53,7 +53,7 @@ brew "cmake"
 # High performance code minimap generator
 brew "code-minimap"
 # Modern diagram scripting language that turns text to diagrams
-brew "d2"
+brew "d2", link: false
 # Modern, maintained replacement for ls
 brew "eza"
 # Play, record, convert, and stream select audio and video codecs
@@ -61,7 +61,7 @@ brew "ffmpeg"
 # Command-line fuzzy finder written in Go
 brew "fzf"
 # GitHub command-line tool
-brew "gh"
+brew "gh", link: false
 # Git extension for versioning large files
 brew "git-lfs"
 # Statically typed language for the Erlang VM
@@ -83,9 +83,9 @@ brew "lazygit"
 # Simple tool to make locally trusted development certificates
 brew "mkcert"
 # Deep clean and optimize your Mac
-brew "mole"
+brew "mole", link: false
 # Remote terminal application
-brew "mosh"
+brew "mosh", link: false
 # Netwide Assembler (NASM) is an 80x86 assembler
 brew "nasm"
 # Ambitious Vim-fork focused on extensibility and agility
@@ -95,7 +95,7 @@ brew "ninja"
 # Open-source, cross-platform JavaScript runtime environment
 brew "node"
 # Manage multiple Node.js versions
-brew "nvm"
+brew "nvm", link: false
 # Create, run, and share large language models (LLMs)
 brew "ollama"
 # Search tool like grep and The Silver Searcher
@@ -239,8 +239,6 @@ cask "hot"
 cask "jetbrains-toolbox"
 # ZSA keyboard firmware flasher
 cask "keymapp"
-# Discover, download, and run local LLMs
-cask "lm-studio"
 # Provides updates to various Microsoft products
 cask "microsoft-auto-update"
 # OpenJDK distribution from Microsoft
