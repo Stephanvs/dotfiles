@@ -60,7 +60,9 @@
   ui = true
 
 [credential]
-  helper = /usr/share/doc/git/contrib/credential/libsecret/git-credential-libsecret
+  # libsecret is Linux-only; do nothing where it isn't installed, so that the
+  # system-level helper (macOS keychain, Git Credential Manager) handles it.
+  helper = "!f() { h=/usr/share/doc/git/contrib/credential/libsecret/git-credential-libsecret; if [ -x $h ]; then exec $h \"$@\"; fi; }; f"
 
 [filter "lfs"]
   clean = git-lfs clean -- %f
