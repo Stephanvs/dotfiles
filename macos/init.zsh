@@ -1,1 +1,1 @@
-alias bubu='brew update && brew upgrade'
+alias bubu='$DOTFILES_HOME/brew/brew-update-all.zsh'
