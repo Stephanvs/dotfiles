@@ -3,19 +3,19 @@
         {
             "Name": "main",
             "Source": "https://github.com/ScoopInstaller/Main.git",
-            "Updated": "2026-12-14T21:26:06+01:00",
+            "Updated": "2026-12-15T17:30:34+01:00",
             "Manifests": 1756
         },
         {
             "Name": "extras",
             "Source": "https://github.com/ScoopInstaller/Extras",
-            "Updated": "2026-12-14T21:26:59+01:00",
+            "Updated": "2026-12-15T18:08:28+01:00",
             "Manifests": 2483
         },
         {
             "Name": "versions",
             "Source": "https://github.com/ScoopInstaller/Versions",
-            "Updated": "2026-12-14T04:52:19+01:00",
+            "Updated": "2026-12-15T20:42:37+01:00",
             "Manifests": 651
         },
         {
@@ -27,7 +27,7 @@
         {
             "Name": "games",
             "Source": "https://github.com/Calinou/scoop-games",
-            "Updated": "2026-12-14T21:59:10+01:00",
+            "Updated": "2026-12-15T20:36:20+01:00",
             "Manifests": 430
         },
         {
@@ -74,9 +74,9 @@
         },
         {
             "Name": "antigravity-cli",
-            "Version": "1.5.30",
+            "Version": "1.5.31",
             "Source": "main",
-            "Updated": "2026-12-12T13:00:26.3482045+01:00",
+            "Updated": "2026-12-15T06:00:20.8338482+01:00",
             "Info": ""
         },
         {
@@ -165,9 +165,9 @@
         },
         {
             "Name": "cursor",
-            "Version": "3.34.14",
+            "Version": "3.34.23",
             "Source": "extras",
-            "Updated": "2026-12-12T09:01:06.8170527+01:00",
+            "Updated": "2026-12-15T02:01:06.7212502+01:00",
             "Info": ""
         },
         {
@@ -571,9 +571,9 @@
         },
         {
             "Name": "telegram",
-            "Version": "7.5.2",
+            "Version": "7.5.3",
             "Source": "extras",
-            "Updated": "2026-12-09T08:40:34.2087379+01:00",
+            "Updated": "2026-12-15T21:00:37.7230369+01:00",
             "Info": ""
         },
         {
@@ -606,9 +606,9 @@
         },
         {
             "Name": "vscode",
-            "Version": "1.150.0",
+            "Version": "1.151.0",
             "Source": "extras",
-            "Updated": "2026-12-09T16:01:15.7280191+01:00",
+            "Updated": "2026-12-15T17:01:06.3731843+01:00",
             "Info": ""
         },
         {
