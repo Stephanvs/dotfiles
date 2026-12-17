@@ -3,19 +3,19 @@
         {
             "Name": "main",
             "Source": "https://github.com/ScoopInstaller/Main.git",
-            "Updated": "2026-12-16T17:24:55+01:00",
-            "Manifests": 1757
+            "Updated": "2026-12-17T17:24:27+01:00",
+            "Manifests": 1760
         },
         {
             "Name": "extras",
             "Source": "https://github.com/ScoopInstaller/Extras",
-            "Updated": "2026-12-16T17:25:26+01:00",
-            "Manifests": 2484
+            "Updated": "2026-12-17T17:48:14+01:00",
+            "Manifests": 2483
         },
         {
             "Name": "versions",
             "Source": "https://github.com/ScoopInstaller/Versions",
-            "Updated": "2026-12-16T10:17:46+01:00",
+            "Updated": "2026-12-17T16:13:45+01:00",
             "Manifests": 651
         },
         {
@@ -27,7 +27,7 @@
         {
             "Name": "games",
             "Source": "https://github.com/Calinou/scoop-games",
-            "Updated": "2026-12-16T10:14:00+01:00",
+            "Updated": "2026-12-17T16:08:25+01:00",
             "Manifests": 430
         },
         {
@@ -46,9 +46,9 @@
     "apps": [
         {
             "Name": "1password-cli",
-            "Version": "2.43.0",
+            "Version": "2.44.0",
             "Source": "main",
-            "Updated": "2026-12-01T19:00:18.2182009+01:00",
+            "Updated": "2026-12-17T20:00:21.95532+01:00",
             "Info": ""
         },
         {
@@ -165,9 +165,9 @@
         },
         {
             "Name": "cursor",
-            "Version": "3.34.23",
+            "Version": "3.35.4",
             "Source": "extras",
-            "Updated": "2026-12-15T02:01:06.7212502+01:00",
+            "Updated": "2026-12-17T00:01:15.100267+01:00",
             "Info": ""
         },
         {
@@ -179,9 +179,9 @@
         },
         {
             "Name": "delta",
-            "Version": "0.23.0",
+            "Version": "0.24.0",
             "Source": "main",
-            "Updated": "2026-11-28T22:00:15.621198+01:00",
+            "Updated": "2026-12-17T04:00:15.9068566+01:00",
             "Info": ""
         },
         {
@@ -228,9 +228,9 @@
         },
         {
             "Name": "gh",
-            "Version": "2.107.0",
+            "Version": "2.108.0",
             "Source": "main",
-            "Updated": "2026-12-11T03:00:35.6769431+01:00",
+            "Updated": "2026-12-17T04:00:16.8143461+01:00",
             "Info": ""
         },
         {
@@ -276,17 +276,10 @@
             "Info": ""
         },
         {
-            "Name": "handy",
-            "Version": "0.10.3",
-            "Source": "extras",
-            "Updated": "2026-12-07T18:00:20.7774953+01:00",
-            "Info": ""
-        },
-        {
             "Name": "helium",
-            "Version": "0.23.1.1",
+            "Version": "0.23.3.1",
             "Source": "extras",
-            "Updated": "2026-12-10T12:00:39.4160681+01:00",
+            "Updated": "2026-12-17T04:00:29.7906517+01:00",
             "Info": ""
         },
         {
@@ -417,9 +410,9 @@
         },
         {
             "Name": "nodejs-lts",
-            "Version": "26.15.0",
+            "Version": "26.15.1",
             "Source": "main",
-            "Updated": "2026-12-09T16:00:26.6584447+01:00",
+            "Updated": "2026-12-17T20:00:37.2370162+01:00",
             "Info": ""
         },
         {
@@ -445,9 +438,9 @@
         },
         {
             "Name": "opencode2",
-            "Version": "2.5.1",
+            "Version": "2.6.1",
             "Source": "versions",
-            "Updated": "2026-12-10T12:00:46.5050097+01:00",
+            "Updated": "2026-12-17T20:00:41.3341569+01:00",
             "Info": ""
         },
         {
@@ -508,9 +501,9 @@
         },
         {
             "Name": "spotify",
-            "Version": "1.3.13.2972.g6a2b09afd11e",
+            "Version": "1.3.14.3042.gfdd7fef95d9f",
             "Source": "extras",
-            "Updated": "2026-12-09T16:00:39.1814995+01:00",
+            "Updated": "2026-12-17T16:00:36.5012276+01:00",
             "Info": ""
         },
         {
@@ -599,9 +592,9 @@
         },
         {
             "Name": "wireshark",
-            "Version": "5.0.0",
+            "Version": "5.0.1",
             "Source": "extras",
-            "Updated": "2026-12-02T22:05:52.6987642+01:00",
+            "Updated": "2026-12-17T04:00:50.9461442+01:00",
             "Info": ""
         },
         {
@@ -620,9 +613,9 @@
         },
         {
             "Name": "zed",
-            "Version": "1.32.0",
+            "Version": "1.33.0",
             "Source": "extras",
-            "Updated": "2026-12-09T20:00:30.4057191+01:00",
+            "Updated": "2026-12-17T00:01:26.4051857+01:00",
             "Info": ""
         },
         {
