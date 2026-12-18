@@ -3,19 +3,19 @@
         {
             "Name": "main",
             "Source": "https://github.com/ScoopInstaller/Main.git",
-            "Updated": "2026-12-17T17:24:27+01:00",
+            "Updated": "2026-12-18T17:24:08+01:00",
             "Manifests": 1760
         },
         {
             "Name": "extras",
             "Source": "https://github.com/ScoopInstaller/Extras",
-            "Updated": "2026-12-17T17:48:14+01:00",
-            "Manifests": 2483
+            "Updated": "2026-12-18T17:41:49+01:00",
+            "Manifests": 2484
         },
         {
             "Name": "versions",
             "Source": "https://github.com/ScoopInstaller/Versions",
-            "Updated": "2026-12-17T16:13:45+01:00",
+            "Updated": "2026-12-18T16:09:22+01:00",
             "Manifests": 651
         },
         {
@@ -27,7 +27,7 @@
         {
             "Name": "games",
             "Source": "https://github.com/Calinou/scoop-games",
-            "Updated": "2026-12-17T16:08:25+01:00",
+            "Updated": "2026-12-18T16:04:07+01:00",
             "Manifests": 430
         },
         {
@@ -74,9 +74,9 @@
         },
         {
             "Name": "antigravity-cli",
-            "Version": "1.5.32",
+            "Version": "1.6.0",
             "Source": "main",
-            "Updated": "2026-12-16T12:00:24.3071824+01:00",
+            "Updated": "2026-12-18T00:00:29.0906999+01:00",
             "Info": ""
         },
         {
@@ -151,9 +151,9 @@
         },
         {
             "Name": "codex",
-            "Version": "0.178.0",
+            "Version": "0.179.0",
             "Source": "main",
-            "Updated": "2026-12-16T05:00:27.0676887+01:00",
+            "Updated": "2026-12-18T04:00:24.8216768+01:00",
             "Info": ""
         },
         {
@@ -179,9 +179,9 @@
         },
         {
             "Name": "delta",
-            "Version": "0.24.0",
+            "Version": "0.25.0",
             "Source": "main",
-            "Updated": "2026-12-17T04:00:15.9068566+01:00",
+            "Updated": "2026-12-18T20:00:15.7388804+01:00",
             "Info": ""
         },
         {
@@ -214,9 +214,9 @@
         },
         {
             "Name": "figma",
-            "Version": "126.12.8",
+            "Version": "126.13.7",
             "Source": "extras",
-            "Updated": "2026-12-03T22:00:19.687062+01:00",
+            "Updated": "2026-12-18T00:00:35.0639535+01:00",
             "Info": ""
         },
         {
@@ -276,10 +276,17 @@
             "Info": ""
         },
         {
+            "Name": "grok-cli",
+            "Version": "1.0.112",
+            "Source": "main",
+            "Updated": "2026-12-18T09:26:42.5280649+01:00",
+            "Info": ""
+        },
+        {
             "Name": "helium",
-            "Version": "0.23.3.1",
+            "Version": "0.23.4.1",
             "Source": "extras",
-            "Updated": "2026-12-17T04:00:29.7906517+01:00",
+            "Updated": "2026-12-18T16:00:48.2464682+01:00",
             "Info": ""
         },
         {
@@ -438,9 +445,9 @@
         },
         {
             "Name": "opencode2",
-            "Version": "2.6.1",
+            "Version": "2.6.4",
             "Source": "versions",
-            "Updated": "2026-12-17T20:00:41.3341569+01:00",
+            "Updated": "2026-12-18T20:00:25.4052391+01:00",
             "Info": ""
         },
         {
@@ -620,9 +627,9 @@
         },
         {
             "Name": "zen-browser",
-            "Version": "1.26b",
+            "Version": "1.27b",
             "Source": "extras",
-            "Updated": "2026-12-10T19:49:27.3569269+01:00",
+            "Updated": "2026-12-18T16:01:00.6324681+01:00",
             "Info": ""
         },
         {
