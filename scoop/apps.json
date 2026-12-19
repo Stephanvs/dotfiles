@@ -3,19 +3,19 @@
         {
             "Name": "main",
             "Source": "https://github.com/ScoopInstaller/Main.git",
-            "Updated": "2026-12-18T17:24:08+01:00",
-            "Manifests": 1760
+            "Updated": "2026-12-19T21:23:53+01:00",
+            "Manifests": 1761
         },
         {
             "Name": "extras",
             "Source": "https://github.com/ScoopInstaller/Extras",
-            "Updated": "2026-12-18T17:41:49+01:00",
+            "Updated": "2026-12-19T21:23:30+01:00",
             "Manifests": 2484
         },
         {
             "Name": "versions",
             "Source": "https://github.com/ScoopInstaller/Versions",
-            "Updated": "2026-12-18T16:09:22+01:00",
+            "Updated": "2026-12-19T20:54:36+01:00",
             "Manifests": 651
         },
         {
@@ -27,7 +27,7 @@
         {
             "Name": "games",
             "Source": "https://github.com/Calinou/scoop-games",
-            "Updated": "2026-12-18T16:04:07+01:00",
+            "Updated": "2026-12-19T20:52:39+01:00",
             "Manifests": 430
         },
         {
@@ -74,9 +74,9 @@
         },
         {
             "Name": "antigravity-cli",
-            "Version": "1.6.0",
+            "Version": "1.6.1",
             "Source": "main",
-            "Updated": "2026-12-18T00:00:29.0906999+01:00",
+            "Updated": "2026-12-19T03:52:31.3040401+01:00",
             "Info": ""
         },
         {
@@ -88,9 +88,9 @@
         },
         {
             "Name": "autohotkey",
-            "Version": "2.0.34",
+            "Version": "2.0.35",
             "Source": "extras",
-            "Updated": "2026-12-11T11:00:37.8652739+01:00",
+            "Updated": "2026-12-19T11:00:19.288725+01:00",
             "Info": ""
         },
         {
@@ -123,9 +123,9 @@
         },
         {
             "Name": "bun",
-            "Version": "1.4.5",
+            "Version": "1.5.0",
             "Source": "main",
-            "Updated": "2026-11-19T16:00:29.1626205+01:00",
+            "Updated": "2026-12-19T03:52:40.3747748+01:00",
             "Info": ""
         },
         {
@@ -144,9 +144,9 @@
         },
         {
             "Name": "cmake",
-            "Version": "4.5.1",
+            "Version": "4.5.2",
             "Source": "main",
-            "Updated": "2026-11-20T00:00:47.4322346+01:00",
+            "Updated": "2026-12-19T03:53:06.4921726+01:00",
             "Info": ""
         },
         {
@@ -165,9 +165,9 @@
         },
         {
             "Name": "cursor",
-            "Version": "3.35.4",
+            "Version": "3.35.11",
             "Source": "extras",
-            "Updated": "2026-12-17T00:01:15.100267+01:00",
+            "Updated": "2026-12-19T00:01:22.297103+01:00",
             "Info": ""
         },
         {
@@ -277,9 +277,9 @@
         },
         {
             "Name": "grok-cli",
-            "Version": "1.0.112",
+            "Version": "1.0.116",
             "Source": "main",
-            "Updated": "2026-12-18T09:26:42.5280649+01:00",
+            "Updated": "2026-12-19T00:01:27.9121662+01:00",
             "Info": ""
         },
         {
@@ -423,6 +423,13 @@
             "Info": ""
         },
         {
+            "Name": "nssm",
+            "Version": "2.24-103",
+            "Source": "main",
+            "Updated": "2026-12-19T22:10:24.6389053+01:00",
+            "Info": ""
+        },
+        {
             "Name": "obs-studio",
             "Version": "33.0.3",
             "Source": "extras",
@@ -480,9 +487,9 @@
         },
         {
             "Name": "raddebugger-alpha",
-            "Version": "0.9.29-alpha",
+            "Version": "0.9.30-alpha",
             "Source": "versions",
-            "Updated": "2026-10-01T12:00:25.4870152+02:00",
+            "Updated": "2026-12-19T00:01:29.4775556+01:00",
             "Info": ""
         },
         {
@@ -515,9 +522,9 @@
         },
         {
             "Name": "starship",
-            "Version": "1.28.0",
+            "Version": "1.28.1",
             "Source": "main",
-            "Updated": "2026-12-16T08:51:20.5650052+01:00",
+            "Updated": "2026-12-19T22:17:19.0155392+01:00",
             "Info": ""
         },
         {
@@ -585,9 +592,9 @@
         },
         {
             "Name": "vscode",
-            "Version": "1.151.0",
+            "Version": "1.151.1",
             "Source": "extras",
-            "Updated": "2026-12-15T17:01:06.3731843+01:00",
+            "Updated": "2026-12-19T07:00:51.4705115+01:00",
             "Info": ""
         },
         {
@@ -627,9 +634,9 @@
         },
         {
             "Name": "zen-browser",
-            "Version": "1.27b",
+            "Version": "1.27.1b",
             "Source": "extras",
-            "Updated": "2026-12-18T16:01:00.6324681+01:00",
+            "Updated": "2026-12-19T19:00:22.7537005+01:00",
             "Info": ""
         },
         {
