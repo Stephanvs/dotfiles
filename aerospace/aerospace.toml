@@ -99,7 +99,7 @@ outer.right =      12
 # end tell'
 # '''
 
-cmd-enter = '''exec-and-forget open -na Ghostty.app'''
+cmd-enter = '''exec-and-forget /usr/bin/open -a Rex "$HOME"'''
 cmd-shift-enter = '''exec-and-forget $HOME/Applications/Zen.app/Contents/MacOS/zen --new-window'''
 
 # See: https://nikitabobko.github.io/AeroSpace/commands#layout
