@@ -75,74 +75,80 @@
       }
     },
     "mini-codex": {
-      "name": "Codex Personal (Mini)",
+      "name": "Codex P (hub)",
       "canonical": "openai",
       "package": "@opencode/ai/providers/openai/responses",
       "settings": {
-        "baseURL": "https://ai-hub.taile6f5e.ts.net:8317/v1",
-        "apiKey": "{file:C:/Users/stephanvs/.config/infra-ai-hub/codex-api-key}"
+        "baseURL": "https://ai-hub.taile6f5e.ts.net:8320/v1",
+        "apiKey": "{file:C:/Users/stephanvs/.config/infra-ai-hub/hub-api-key}"
       },
       "models": {
-        "gpt-6.1-sol": {
-          "modelID": "gpt-6.1-sol"
-        },
-        "gpt-image-2": {
-          "modelID": "gpt-image-2"
-        },
-        "gpt-image-2.5": {
-          "modelID": "gpt-image-2.5"
-        },
-        "gpt-image-2.6-flare": {
-          "modelID": "gpt-image-2.6-flare"
+        "gpt-6-chat-thinking": {
+          "modelID": "gpt-6-chat-thinking"
         },
         "gpt-6-astra": {
           "modelID": "gpt-6-astra"
         },
-        "gpt-6-sol": {
-          "modelID": "gpt-6-sol"
+        "gpt-6.1-sol": {
+          "modelID": "gpt-6.1-sol"
         },
         "gpt-6.1-terra": {
           "modelID": "gpt-6.1-terra"
         },
-        "gpt-6-luna": {
-          "modelID": "gpt-6-luna"
+        "gpt-5.6-terra": {
+          "modelID": "gpt-5.6-terra"
+        },
+        "codex-auto-review": {
+          "modelID": "codex-auto-review"
+        },
+        "gpt-6.2-astra": {
+          "modelID": "gpt-6.2-astra"
         },
         "gpt-5.6-sol": {
           "modelID": "gpt-5.6-sol"
         },
-        "gpt-image-1.5": {
-          "modelID": "gpt-image-1.5"
+        "gpt-image-2.5-sunburst": {
+          "modelID": "gpt-image-2.5-sunburst"
         },
-        "gpt-image-2.6-sunburst": {
-          "modelID": "gpt-image-2.6-sunburst"
+        "gpt-image-2.6-flare": {
+          "modelID": "gpt-image-2.6-flare"
         },
-        "gpt-image-2.6": {
-          "modelID": "gpt-image-2.6"
+        "gpt-6.2-sol": {
+          "modelID": "gpt-6.2-sol"
         },
-        "gpt-6-chat-thinking": {
-          "modelID": "gpt-6-chat-thinking"
-        },
-        "gpt-5.6-terra": {
-          "modelID": "gpt-5.6-terra"
-        },
-        "gpt-5.6-luna": {
-          "modelID": "gpt-5.6-luna"
+        "gpt-6-sol": {
+          "modelID": "gpt-6-sol"
         },
         "gpt-image-2.5-flare": {
           "modelID": "gpt-image-2.5-flare"
         },
-        "gpt-image-2.5-sunburst": {
-          "modelID": "gpt-image-2.5-sunburst"
+        "gpt-image-2.6-sunburst": {
+          "modelID": "gpt-image-2.6-sunburst"
         },
-        "codex-auto-review": {
-          "modelID": "codex-auto-review"
+        "gpt-5.6-luna": {
+          "modelID": "gpt-5.6-luna"
+        },
+        "gpt-image-2": {
+          "modelID": "gpt-image-2"
+        },
+        "gpt-image-1.5": {
+          "modelID": "gpt-image-1.5"
+        },
+        "gpt-image-2.6": {
+          "modelID": "gpt-image-2.6"
+        },
+        "gpt-6-luna": {
+          "modelID": "gpt-6-luna"
+        },
+        "gpt-image-2.5": {
+          "modelID": "gpt-image-2.5"
         }
       }
     }
   },
   "agents": {
     "title": {
-      "model": "openai/gpt-5.6-luna-fast/low"
+      "model": "openai/gpt-6-luna-fast"
     },
     "plan": {
       "mode": "primary",
@@ -400,6 +406,10 @@
         "environment": {
           "OPENCODE_BROWSER_RUNTIME": "auto-update"
         }
+      },
+      "trello": {
+        "type": "remote",
+        "url": "https://mcp.trello.com/v1"
       }
     }
   }

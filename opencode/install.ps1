@@ -18,7 +18,8 @@ foreach ($link in @(
     @{ Name = 'themes'; Label = 'OpenCode themes link' },
     @{ Name = 'rules'; Label = 'OpenCode rules link' },
     @{ Name = 'AGENTS.md'; Label = 'OpenCode agents link' },
-    @{ Name = 'commands'; Label = 'OpenCode commands link' }
+    @{ Name = 'commands'; Label = 'OpenCode commands link' },
+    @{ Name = 'skills/hex/SKILL.md'; Label = 'OpenCode Hex skill link' }
 )) {
     New-Symlink -SourcePath "$PSScriptRoot/$($link.Name)" -TargetPath "$HOME/.config/opencode/$($link.Name)" -Label $link.Label
 }

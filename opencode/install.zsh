@@ -14,3 +14,4 @@ symlink opencode/rules "$HOME/.config/opencode/rules"
 symlink opencode/themes "$HOME/.config/opencode/themes"
 symlink opencode/commands "$HOME/.config/opencode/commands"
 symlink opencode/claude-acp "$HOME/.config/opencode/claude-acp"
+symlink opencode/skills/hex/SKILL.md "$HOME/.config/opencode/skills/hex/SKILL.md" true
