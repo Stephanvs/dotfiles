@@ -3,20 +3,20 @@
         {
             "Name": "main",
             "Source": "https://github.com/ScoopInstaller/Main.git",
-            "Updated": "2026-12-19T21:23:53+01:00",
-            "Manifests": 1761
+            "Updated": "2026-12-20T21:25:02+01:00",
+            "Manifests": 1763
         },
         {
             "Name": "extras",
             "Source": "https://github.com/ScoopInstaller/Extras",
-            "Updated": "2026-12-19T21:23:30+01:00",
+            "Updated": "2026-12-20T21:26:15+01:00",
             "Manifests": 2484
         },
         {
             "Name": "versions",
             "Source": "https://github.com/ScoopInstaller/Versions",
-            "Updated": "2026-12-19T20:54:36+01:00",
-            "Manifests": 651
+            "Updated": "2026-12-20T21:11:35+01:00",
+            "Manifests": 650
         },
         {
             "Name": "nerd-fonts",
@@ -27,7 +27,7 @@
         {
             "Name": "games",
             "Source": "https://github.com/Calinou/scoop-games",
-            "Updated": "2026-12-19T20:52:39+01:00",
+            "Updated": "2026-12-20T21:08:40+01:00",
             "Manifests": 430
         },
         {
@@ -452,9 +452,9 @@
         },
         {
             "Name": "opencode2",
-            "Version": "2.6.4",
+            "Version": "2.6.6",
             "Source": "versions",
-            "Updated": "2026-12-18T20:00:25.4052391+01:00",
+            "Updated": "2026-12-20T18:00:19.9387068+01:00",
             "Info": ""
         },
         {
