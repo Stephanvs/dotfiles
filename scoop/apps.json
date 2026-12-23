@@ -3,19 +3,19 @@
         {
             "Name": "main",
             "Source": "https://github.com/ScoopInstaller/Main.git",
-            "Updated": "2026-12-22T21:24:00+01:00",
+            "Updated": "2026-12-23T21:23:42+01:00",
             "Manifests": 1765
         },
         {
             "Name": "extras",
             "Source": "https://github.com/ScoopInstaller/Extras",
-            "Updated": "2026-12-22T21:24:00+01:00",
+            "Updated": "2026-12-23T21:23:30+01:00",
             "Manifests": 2483
         },
         {
             "Name": "versions",
             "Source": "https://github.com/ScoopInstaller/Versions",
-            "Updated": "2026-12-22T20:29:03+01:00",
+            "Updated": "2026-12-23T20:09:09+01:00",
             "Manifests": 650
         },
         {
@@ -27,7 +27,7 @@
         {
             "Name": "games",
             "Source": "https://github.com/Calinou/scoop-games",
-            "Updated": "2026-12-22T20:24:07+01:00",
+            "Updated": "2026-12-23T20:03:31+01:00",
             "Manifests": 430
         },
         {
@@ -74,9 +74,9 @@
         },
         {
             "Name": "antigravity-cli",
-            "Version": "1.6.2",
+            "Version": "1.6.3",
             "Source": "main",
-            "Updated": "2026-12-22T10:00:34.0775649+01:00",
+            "Updated": "2026-12-23T06:00:26.2544018+01:00",
             "Info": ""
         },
         {
@@ -151,9 +151,9 @@
         },
         {
             "Name": "codex",
-            "Version": "0.179.0",
+            "Version": "0.180.0",
             "Source": "main",
-            "Updated": "2026-12-18T04:00:24.8216768+01:00",
+            "Updated": "2026-12-23T06:00:33.7023742+01:00",
             "Info": ""
         },
         {
@@ -165,9 +165,9 @@
         },
         {
             "Name": "cursor",
-            "Version": "3.35.11",
+            "Version": "3.36.4",
             "Source": "extras",
-            "Updated": "2026-12-19T00:01:22.297103+01:00",
+            "Updated": "2026-12-23T18:03:14.8002766+01:00",
             "Info": ""
         },
         {
@@ -438,9 +438,9 @@
         },
         {
             "Name": "obsidian",
-            "Version": "1.15.1",
+            "Version": "1.16.2",
             "Source": "extras",
-            "Updated": "2026-11-12T19:00:31.4972216+01:00",
+            "Updated": "2026-12-23T02:01:21.6476395+01:00",
             "Info": ""
         },
         {
