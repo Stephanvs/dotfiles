@@ -405,7 +405,9 @@
         ],
         "environment": {
           "OPENCODE_BROWSER_RUNTIME": "auto-update"
-        }
+        },
+        "cwd": "C:\\Users\\stephanvs",
+        "pool": true
       },
       "trello": {
         "type": "remote",
