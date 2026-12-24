@@ -1,6 +1,6 @@
 {
-  "last_update": "2026-12-24T15:30:26.5898557+01:00",
-  "scoop_repo": "https://github.com/ScoopInstaller/Scoop",
-  "scoop_branch": "master",
-  "ignore_running_processes": true
+    "last_update":  "2026-12-24T19:00:27.6858090+01:00",
+    "scoop_repo":  "https://github.com/ScoopInstaller/Scoop",
+    "scoop_branch":  "master",
+    "ignore_running_processes":  true
 }
