@@ -83,6 +83,7 @@ hex vocabulary list --json                   # every term with its spellings
 hex vocabulary add OpenCode                  # a term on its own
 hex vocabulary add OpenCode --sounds-like "open code,opencoat"
 hex vocabulary add "Ada Lovelace" --sounds-like "aid a lovelace"
+hex vocabulary add Synter --sounds-like "center,sinter"   # a name that sounds like a common word
 hex vocabulary remove OpenCode
 ```
 
@@ -95,6 +96,13 @@ hex vocabulary remove OpenCode
   `final_text` for a name or word that comes out wrong the same way more than
   once. Add the right spelling as the term and the wrong ones as
   `--sounds-like`. One odd transcript is not a pattern.
+- A name can sound exactly like an ordinary word ("Synter" heard as
+  "center"). History then shows the word often, mostly in its real sense, so
+  count only the uses where the person meant the name. Hex replaces every
+  listed spelling wherever it appears, so listing "center" also turns each real
+  "center" into "Synter". List a common word only when the name comes up far
+  more than the word, and ask the person first. A spelling the person almost
+  never means ("sinter") costs little to list.
 - Say what you added. Don't remove or respell a term the person didn't name.
 - Hex has to be running: without it these exit 3 with `not-running`. Start it
   with `hex start` only if the person asks.
@@ -128,6 +136,25 @@ Tools: `list_meetings`, `search_transcripts`, `get_transcript`,
 `hex-meeting://<meeting_id>`. The server is read-only: it cannot record, edit,
 delete, or generate anything. Setup for each client:
 https://anoma.ly/hex/mcp.
+
+## Read a screen capture
+
+Hex Annotate captures someone's screen while they talk, click, and draw red
+marks, as a `.hexannotation` folder: read `summary.md` first, then
+`contact-sheet.webp` and `frames/`; `annotation.json` holds every word, mark,
+and click. Run `hex annotate list` for the newest captures first. With Labs ›
+Agent tools for captures on (`hex labs on annotate-agent-tools`), look closer
+from the command line:
+
+```sh
+hex annotate inspect --marks                 # what was said, drawn, and clicked
+hex annotate zoom --mark 2                   # a closer look at one mark
+hex annotate frames --from 0:04 --to 0:06
+hex annotate skill                           # the full guide for agents
+```
+
+The capture is the bug report: read it before asking the person to explain.
+More: https://anoma.ly/hex/annotate/.
 
 ## Drive the app
 
