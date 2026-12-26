@@ -3,20 +3,20 @@
         {
             "Name": "main",
             "Source": "https://github.com/ScoopInstaller/Main.git",
-            "Updated": "2026-12-25T19:57:22+01:00",
+            "Updated": "2026-12-26T17:23:23+01:00",
             "Manifests": 1764
         },
         {
             "Name": "extras",
             "Source": "https://github.com/ScoopInstaller/Extras",
-            "Updated": "2026-12-25T19:52:07+01:00",
+            "Updated": "2026-12-26T19:56:11+01:00",
             "Manifests": 2482
         },
         {
             "Name": "versions",
             "Source": "https://github.com/ScoopInstaller/Versions",
-            "Updated": "2026-12-25T19:51:11+01:00",
-            "Manifests": 652
+            "Updated": "2026-12-26T16:00:10+01:00",
+            "Manifests": 653
         },
         {
             "Name": "nerd-fonts",
@@ -27,7 +27,7 @@
         {
             "Name": "games",
             "Source": "https://github.com/Calinou/scoop-games",
-            "Updated": "2026-12-25T16:46:53+01:00",
+            "Updated": "2026-12-26T15:56:47+01:00",
             "Manifests": 430
         },
         {
@@ -298,9 +298,9 @@
         },
         {
             "Name": "imagemagick",
-            "Version": "7.1.2-38",
+            "Version": "7.1.2-39",
             "Source": "main",
-            "Updated": "2026-12-13T22:00:28.7743589+01:00",
+            "Updated": "2026-12-26T04:00:25.7108066+01:00",
             "Info": ""
         },
         {
