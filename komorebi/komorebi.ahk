@@ -1,5 +1,8 @@
 #Requires AutoHotkey v2.0.2
 #SingleInstance Force
+#InstallKeybdHook
+
+SC03A::Send "{Esc}"
 
 ; Key bindings for Komorebic:
 ; # = Win | Mod
