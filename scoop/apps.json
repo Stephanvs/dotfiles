@@ -3,19 +3,19 @@
         {
             "Name": "main",
             "Source": "https://github.com/ScoopInstaller/Main.git",
-            "Updated": "2026-12-27T17:23:17+01:00",
-            "Manifests": 1765
+            "Updated": "2026-12-28T21:24:12+01:00",
+            "Manifests": 1768
         },
         {
             "Name": "extras",
             "Source": "https://github.com/ScoopInstaller/Extras",
-            "Updated": "2026-12-27T17:23:15+01:00",
-            "Manifests": 2482
+            "Updated": "2026-12-28T21:23:38+01:00",
+            "Manifests": 2484
         },
         {
             "Name": "versions",
             "Source": "https://github.com/ScoopInstaller/Versions",
-            "Updated": "2026-12-27T16:32:17+01:00",
+            "Updated": "2026-12-28T20:15:14+01:00",
             "Manifests": 653
         },
         {
@@ -27,7 +27,7 @@
         {
             "Name": "games",
             "Source": "https://github.com/Calinou/scoop-games",
-            "Updated": "2026-12-27T16:24:34+01:00",
+            "Updated": "2026-12-28T20:08:39+01:00",
             "Manifests": 430
         },
         {
@@ -165,9 +165,9 @@
         },
         {
             "Name": "cursor",
-            "Version": "3.36.4",
+            "Version": "3.36.16",
             "Source": "extras",
-            "Updated": "2026-12-23T18:03:14.8002766+01:00",
+            "Updated": "2026-12-28T19:01:45.8148158+01:00",
             "Info": ""
         },
         {
