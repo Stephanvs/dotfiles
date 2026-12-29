@@ -3,19 +3,19 @@
         {
             "Name": "main",
             "Source": "https://github.com/ScoopInstaller/Main.git",
-            "Updated": "2026-12-28T21:24:12+01:00",
-            "Manifests": 1768
+            "Updated": "2026-12-29T17:24:19+01:00",
+            "Manifests": 1771
         },
         {
             "Name": "extras",
             "Source": "https://github.com/ScoopInstaller/Extras",
-            "Updated": "2026-12-28T21:23:38+01:00",
-            "Manifests": 2484
+            "Updated": "2026-12-29T18:14:54+01:00",
+            "Manifests": 2485
         },
         {
             "Name": "versions",
             "Source": "https://github.com/ScoopInstaller/Versions",
-            "Updated": "2026-12-28T20:15:14+01:00",
+            "Updated": "2026-12-29T13:49:21+01:00",
             "Manifests": 653
         },
         {
@@ -27,7 +27,7 @@
         {
             "Name": "games",
             "Source": "https://github.com/Calinou/scoop-games",
-            "Updated": "2026-12-28T20:08:39+01:00",
+            "Updated": "2026-12-29T13:40:16+01:00",
             "Manifests": 430
         },
         {
@@ -74,9 +74,9 @@
         },
         {
             "Name": "antigravity-cli",
-            "Version": "1.6.4",
+            "Version": "1.6.5",
             "Source": "main",
-            "Updated": "2026-12-24T06:00:36.8818079+01:00",
+            "Updated": "2026-12-29T07:00:35.9702124+01:00",
             "Info": ""
         },
         {
@@ -88,9 +88,9 @@
         },
         {
             "Name": "autohotkey",
-            "Version": "2.0.35",
+            "Version": "2.0.36",
             "Source": "extras",
-            "Updated": "2026-12-19T11:00:19.288725+01:00",
+            "Updated": "2026-12-29T15:00:29.5294644+01:00",
             "Info": ""
         },
         {
@@ -165,9 +165,9 @@
         },
         {
             "Name": "cursor",
-            "Version": "3.36.16",
+            "Version": "3.36.19",
             "Source": "extras",
-            "Updated": "2026-12-28T19:01:45.8148158+01:00",
+            "Updated": "2026-12-29T11:01:19.3415368+01:00",
             "Info": ""
         },
         {
@@ -263,9 +263,9 @@
         },
         {
             "Name": "glow",
-            "Version": "3.1.0",
+            "Version": "3.1.1",
             "Source": "main",
-            "Updated": "2026-12-01T12:00:09.4621356+01:00",
+            "Updated": "2026-12-29T07:00:37.2149333+01:00",
             "Info": ""
         },
         {
@@ -277,9 +277,9 @@
         },
         {
             "Name": "grok-cli",
-            "Version": "1.0.116",
+            "Version": "1.0.122",
             "Source": "main",
-            "Updated": "2026-12-19T00:01:27.9121662+01:00",
+            "Updated": "2026-12-29T07:00:41.1749895+01:00",
             "Info": ""
         },
         {
@@ -459,9 +459,9 @@
         },
         {
             "Name": "opencode2",
-            "Version": "2.6.7",
+            "Version": "2.7.0",
             "Source": "versions",
-            "Updated": "2026-12-22T14:03:18.9545203+01:00",
+            "Updated": "2026-12-29T15:00:33.4227427+01:00",
             "Info": ""
         },
         {
