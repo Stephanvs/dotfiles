@@ -23,32 +23,32 @@
             "keys": "ctrl+c"
         },
         {
-            "id": "Terminal.MoveFocusLeft",
-            "keys": "ctrl+h"
+            "id": "Terminal.FindText",
+            "keys": "ctrl+shift+f"
         },
         {
             "id": "Terminal.PasteFromClipboard",
             "keys": "ctrl+v"
         },
         {
-            "id": "Terminal.FindText",
-            "keys": "ctrl+shift+f"
+            "id": "Terminal.MoveFocusLeft",
+            "keys": "ctrl+h"
         },
         {
             "id": "Terminal.DuplicatePaneAuto",
             "keys": "alt+shift+d"
         },
         {
-            "id": "Terminal.SwapPaneUp",
-            "keys": "ctrl+alt+k"
+            "id": null,
+            "keys": "alt+down"
         },
         {
             "id": "Terminal.SwapPaneRight",
             "keys": "ctrl+alt+l"
         },
         {
-            "id": null,
-            "keys": "alt+down"
+            "id": "Terminal.SwapPaneUp",
+            "keys": "ctrl+alt+k"
         },
         {
             "id": "Terminal.MoveFocusDown",
@@ -174,7 +174,7 @@
             "font":
             {
                 "face": "OpenMono Nerd",
-                "size": 12
+                "size": 10
             },
             "opacity": 95,
             "padding": "0",
