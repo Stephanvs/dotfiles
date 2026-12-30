@@ -3,19 +3,19 @@
         {
             "Name": "main",
             "Source": "https://github.com/ScoopInstaller/Main.git",
-            "Updated": "2026-12-29T17:24:19+01:00",
-            "Manifests": 1771
+            "Updated": "2026-12-30T17:23:13+01:00",
+            "Manifests": 1774
         },
         {
             "Name": "extras",
             "Source": "https://github.com/ScoopInstaller/Extras",
-            "Updated": "2026-12-29T18:14:54+01:00",
+            "Updated": "2026-12-30T17:23:04+01:00",
             "Manifests": 2485
         },
         {
             "Name": "versions",
             "Source": "https://github.com/ScoopInstaller/Versions",
-            "Updated": "2026-12-29T13:49:21+01:00",
+            "Updated": "2026-12-30T17:18:16+01:00",
             "Manifests": 653
         },
         {
@@ -27,7 +27,7 @@
         {
             "Name": "games",
             "Source": "https://github.com/Calinou/scoop-games",
-            "Updated": "2026-12-29T13:40:16+01:00",
+            "Updated": "2026-12-30T17:12:44+01:00",
             "Manifests": 430
         },
         {
@@ -53,9 +53,9 @@
         },
         {
             "Name": "7zip",
-            "Version": "26.06",
+            "Version": "26.07",
             "Source": "main",
-            "Updated": "2026-11-07T17:00:21.9984187+01:00",
+            "Updated": "2026-12-30T14:01:18.838679+01:00",
             "Info": ""
         },
         {
@@ -74,9 +74,9 @@
         },
         {
             "Name": "antigravity-cli",
-            "Version": "1.6.5",
+            "Version": "1.6.6",
             "Source": "main",
-            "Updated": "2026-12-29T07:00:35.9702124+01:00",
+            "Updated": "2026-12-30T10:07:10.3010848+01:00",
             "Info": ""
         },
         {
@@ -179,9 +179,9 @@
         },
         {
             "Name": "delta",
-            "Version": "0.25.0",
+            "Version": "0.26.3",
             "Source": "main",
-            "Updated": "2026-12-18T20:00:15.7388804+01:00",
+            "Updated": "2026-12-30T10:07:34.4647416+01:00",
             "Info": ""
         },
         {
@@ -438,9 +438,9 @@
         },
         {
             "Name": "obs-studio",
-            "Version": "33.0.3",
+            "Version": "33.1.0",
             "Source": "extras",
-            "Updated": "2026-11-22T07:00:28.1312877+01:00",
+            "Updated": "2026-12-30T03:08:19.0106361+01:00",
             "Info": ""
         },
         {
@@ -564,9 +564,9 @@
         },
         {
             "Name": "telegram",
-            "Version": "7.5.4",
+            "Version": "7.6.0",
             "Source": "extras",
-            "Updated": "2026-12-22T14:03:26.3284712+01:00",
+            "Updated": "2026-12-30T03:08:31.1626199+01:00",
             "Info": ""
         },
         {
