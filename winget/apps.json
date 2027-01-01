@@ -1,6 +1,6 @@
 {
 	"$schema" : "https://aka.ms/winget-packages.schema.2.0.json",
-	"CreationDate" : "2026-12-30T20:00:57.988-00:00",
+	"CreationDate" : "2027-01-01T18:00:10.545-00:00",
 	"Sources" : 
 	[
 		{
@@ -122,6 +122,9 @@
 				},
 				{
 					"PackageIdentifier" : "Microsoft.VCRedist.2015+.x86"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.VisualStudio.Installer"
 				},
 				{
 					"PackageIdentifier" : "Microsoft.VisualStudio.Professional"
